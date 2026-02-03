@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>航考通无人机学习中心</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top-bar">
+      <div>
+        <h1>学习中心</h1>
+        <p class="subtitle">多旋翼无人机 · 视距内驾驶员</p>
+      </div>
+      <div class="avatar">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="badge">航考通无人机</p>
+        <h2>无人机培训机构专属小程序定制开发</h2>
+        <button class="primary">立即咨询</button>
+      </div>
+      <div class="hero-image"></div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <span class="label">做题数量</span>
+        <strong id="questions">0</strong>
+        <span class="unit">道</span>
+      </div>
+      <div class="stat">
+        <span class="label">准确率</span>
+        <strong id="accuracy">0</strong>
+        <span class="unit">%</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>开始练习</h3>
+      <div class="grid" id="practice-grid"></div>
+    </section>
+
+    <section class="promo">
+      <div>
+        <h4>1:1真实考场模拟</h4>
+        <ul>
+          <li>上机界面还原 · 沉浸式体验</li>
+          <li>提前了解考试界面操作</li>
+          <li>高度还原考场出题规则</li>
+        </ul>
+        <button class="ghost">去考试</button>
+      </div>
+      <div class="promo-card">
+        <div class="screen"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>常用工具</h3>
+      <div class="tool-row">
+        <div class="tool">错题本</div>
+        <div class="tool">收藏夹</div>
+        <div class="tool">学习记录</div>
+        <div class="tool">数据榜单</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>考试中心</h3>
+      <div class="exam-card">
+        <div>
+          <p class="light">最近一次模拟考试</p>
+          <h4 id="latest">暂无记录</h4>
+          <button class="ghost" id="exam-cta">立即开始模拟考试</button>
+        </div>
+        <div class="ring"></div>
+      </div>
+      <div class="list" id="exam-list"></div>
+    </section>
+
+    <section class="section">
+      <h3>我的</h3>
+      <div class="profile-card">
+        <div class="profile-main">
+          <div class="profile-avatar"></div>
+          <div>
+            <h4 id="username">用户</h4>
+            <p class="light" id="session"></p>
+            <p class="light" id="coach"></p>
+          </div>
+        </div>
+        <div class="profile-stats">
+          <div>
+            <strong id="latest-exam">--</strong>
+            <span>最近考试</span>
+          </div>
+          <div>
+            <strong id="days">0</strong>
+            <span>坚持天数</span>
+          </div>
+          <div>
+            <strong id="total">0</strong>
+            <span>刷题总数</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="tab-bar">
+      <button class="active">学习</button>
+      <button>考试</button>
+      <button>我的</button>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
